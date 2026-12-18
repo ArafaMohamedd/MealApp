@@ -1,17 +1,43 @@
-# meal_app
+# Meal App
 
-A new Flutter project.
+A Flutter recipe app that covers all types of food. Meals are grouped into
+categories, you can open a meal for its ingredients and step-by-step
+instructions, filter the list to quick and easy meals, and save favourites that
+stay in the app.
 
-## Getting Started
+## Screenshots
 
-This project is a starting point for a Flutter application.
+|  |  |  |
+|:--:|:--:|:--:|
+| <img src="screenshots/01-categories.jpg" width="200" alt="Categories"><br>**Categories** | <img src="screenshots/02-navigation-drawer.jpg" width="200" alt="Navigation drawer"><br>**Navigation drawer** | <img src="screenshots/03-quick-easy-meals.jpg" width="200" alt="Quick & Easy meals"><br>**Quick & Easy meals** |
+| <img src="screenshots/04-meal-details.jpg" width="200" alt="Meal details"><br>**Meal details** | <img src="screenshots/05-ingredients-and-steps.jpg" width="200" alt="Ingredients and steps"><br>**Ingredients and steps** | <img src="screenshots/06-last-steps.jpg" width="200" alt="Last steps"><br>**Last steps** |
+| <img src="screenshots/07-meal-filters.jpg" width="200" alt="Meal filters"><br>**Meal filters** | <img src="screenshots/08-favorites.jpg" width="200" alt="Favorites"><br>**Favorites** | <img src="screenshots/09-empty-favorites.jpg" width="200" alt="Empty favorites"><br>**Empty favorites** |
 
-A few resources to get you started if this is your first Flutter project:
+## Features
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- Food categories and a meal list for each one
+- Meal details with ingredients and preparation steps
+- Filters for quick and easy meals
+- Favourites, with an empty state
+- Navigation drawer and a tab layout
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-"# MealApp" 
+## Tech stack
+
+- Flutter and Dart
+- Local model data (`lib/dummy_data.dart`) and reusable widgets
+
+## Getting started
+
+```bash
+flutter pub get
+flutter run
+```
+
+## Project structure
+
+```
+lib/
+  models/    Category and meal models
+  screens/   Categories, meals, meal details, filters, favourites, tabs
+  widgets/   Category tile, meal item, main drawer
+```
